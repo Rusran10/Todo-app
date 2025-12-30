@@ -1,0 +1,127 @@
+/* General */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #121212;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+/* Form Container */
+.form-container, .dashboard-container {
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #ff9800;
+}
+
+/* Inputs */
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #2c2c2c;
+  color: #e0e0e0;
+}
+
+input:focus {
+  border: 2px solid #ff9800;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  background-color: #ff9800;
+  color: #121212;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #e68900;
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #2c2c2c;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideUp 0.5s ease;
+}
+
+li button {
+  background-color: #e53935;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+li button:hover {
+  background-color: #b71c1c;
+}
+
+/* Logout Button */
+.logout-btn {
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {opacity:0; transform: translateY(-20px);}
+  100% {opacity:1; transform: translateY(0);}
+}
+
+@keyframes slideUp {
+  0% {opacity:0; transform: translateY(10px);}
+  100% {opacity:1; transform: translateY(0);}
+}
+
+/* Links */
+a {
+  color: #ff9800;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Todo Input Group */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.todo-input input {
+  flex: 1;
+}
